@@ -1,3 +1,4 @@
+-
 # Hi there 👋, I'm **Om Shewale**
 
 <p align="center">
@@ -108,34 +109,6 @@ A productivity app that rewards focus sessions by growing virtual plants.
 - AI Projects
 - Backend APIs
 - Android Development
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Omshewale166&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Omshewale166&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omshewale166&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Omshewale166&theme=tokyonight&column=7"/>
-
-</p>
 
 ---
 
