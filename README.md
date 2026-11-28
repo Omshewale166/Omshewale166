@@ -1,5 +1,5 @@
 -
-# Hi there 👋, I'm **Om Shewale**
+# Hi there 👋, I'm **neXus**
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Software+Developer;Open+Source+Contributor;Flutter+Developer;Python+%7C+C%2B%2B+%7C+JavaScript;Always+Learning+New+Technologies" />
