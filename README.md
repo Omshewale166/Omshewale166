@@ -97,11 +97,6 @@ A modern Android task management application with
 
 ---
 
-### 🌱 Focus Garden
-A productivity app that rewards focus sessions by growing virtual plants.
-
----
-
 # 🌟 Currently Working On
 
 - Open Source Contributions
@@ -109,16 +104,6 @@ A productivity app that rewards focus sessions by growing virtual plants.
 - AI Projects
 - Backend APIs
 - Android Development
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Omshewale166&theme=tokyo-night"/>
-
-</p>
 
 ---
 
